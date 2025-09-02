@@ -1,0 +1,39 @@
+body{
+    background:  linear-gradient(135deg, #ff9a9e, #fad0c4);
+    font-family: "comic sns MS",cursive,sans-serif;
+    text-align:center;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+button{
+    font-family: "comic sns MS",cursive,sans-serif;
+    background-color: crimson;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.2rem;
+    border-radius: 25px;
+    margin: 10px;
+    color: #fad0c4;cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+  50% { opacity: 1; }
+  100% { transform: translateY(-10vh) scale(1); opacity: 0; }
+}
+
+.heart {
+  position: absolute;
+  bottom: 0;
+  color: #ff3366;
+  font-size: 2rem;
+  animation: float 6s infinite;
+}
